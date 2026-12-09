@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="342" rx="138" ry="16" fill="#E3D9DD"/>
+  <!-- Gift Box Back -->
+  <rect x="64" y="156" width="272" height="172" rx="24" fill="#1E1E22"/>
+  <!-- Ribbon -->
+  <rect x="184" y="156" width="32" height="172" fill="#F2B8C6"/>
+  <rect x="64" y="230" width="272" height="24" fill="#F2B8C6" fill-opacity="0.9"/>
+  <!-- Curated Cookware & Porcelain Silhouette Inside Box -->
+  <rect x="86" y="102" width="114" height="68" rx="16" fill="#FFFFFF" stroke="#D4A373" stroke-width="2.5"/>
+  <ellipse cx="143" cy="102" rx="54" ry="10" fill="#F3EFF1" stroke="#D4A373" stroke-width="2"/>
+  <circle cx="143" cy="92" r="8" fill="#D4A373"/>
+  <!-- Stacked Plates -->
+  <ellipse cx="264" cy="148" rx="52" ry="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <ellipse cx="264" cy="134" rx="44" ry="10" fill="#FFFFFF" stroke="#D4A373" stroke-width="2"/>
+  <ellipse cx="264" cy="122" rx="34" ry="8" fill="#FCEEF2" stroke="#D4A373" stroke-width="1.5"/>
+  <!-- Blush Bow -->
+  <path d="M200 156C174 132 146 142 158 164C166 176 190 166 200 156Z" fill="#F2B8C6" stroke="#B84A6A" stroke-width="2"/>
+  <path d="M200 156C226 132 254 142 242 164C234 176 210 166 200 156Z" fill="#F2B8C6" stroke="#B84A6A" stroke-width="2"/>
+  <circle cx="200" cy="158" r="10" fill="#B84A6A"/>
+</svg>

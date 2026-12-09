@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="342" rx="126" ry="15" fill="#E3D9DD"/>
+  <!-- Crystal Carafe / Pitcher -->
+  <path d="M124 108C124 98 134 92 146 92H206C218 92 224 102 222 118L212 162C232 194 238 256 226 306C222 320 208 328 176 328C144 328 130 320 126 306C114 256 120 194 140 162L124 108Z" fill="#FFFFFF" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="2.5"/>
+  <!-- Pitcher Handle -->
+  <path d="M214 128C246 128 258 164 246 218C240 242 228 256 220 260" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  <!-- Gold Rim -->
+  <ellipse cx="175" cy="96" rx="46" ry="7" stroke="#D4A373" stroke-width="3" fill="#FFFFFF"/>
+  <!-- Ribbed Glass Detail -->
+  <line x1="154" y1="184" x2="148" y2="306" stroke="#E2E8F0" stroke-width="3"/>
+  <line x1="176" y1="184" x2="176" y2="310" stroke="#E2E8F0" stroke-width="3"/>
+  <line x1="198" y1="184" x2="204" y2="306" stroke="#E2E8F0" stroke-width="3"/>
+  <!-- Two Crystal Goblets -->
+  <g transform="translate(248, 178)">
+    <path d="M14 14H74L68 78C66 96 54 108 44 108C34 108 22 96 20 78L14 14Z" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="2"/>
+    <ellipse cx="44" cy="14" rx="30" ry="5" stroke="#D4A373" stroke-width="2.5" fill="#FFFFFF"/>
+    <rect x="41" y="108" width="6" height="44" fill="#E2E8F0"/>
+    <ellipse cx="44" cy="154" rx="22" ry="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  </g>
+</svg>

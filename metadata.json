@@ -1,0 +1,8 @@
+{
+  "name": "وون مارت",
+  "description": "پیش‌نمایش فروشگاه اینترنتی وون مارت (Woon Mart) در اصفهان — فروش انواع قابلمه، ظروف چینی، ظروف پخت‌وپز، لوازم پذیرایی و ملزومات جهیزیه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
